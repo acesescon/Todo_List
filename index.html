@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+    <head>
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="png" href="img/icon.png">
+        <title>To-Do</title>
+    </head>
+
+    <body>
+        <header>
+            <div>
+                <img src="img/check_list.png" style="width: 1.5rem; height: 1.5rem;">
+                <h1>Todo Manager</h1>
+            </div>
+            <p>Organize your tasks efficiently</p>
+        </header>
+        <nav>
+            <button id="todo_section" onclick="displayTodo()">Add Todo</button> |
+            <button id="display_section" onclick="displayDisplay()">Display Todo</button>
+        </nav>
+
+        <section id="add_todo">
+            <div class="container">
+                <div>
+                    <img src="img/add_icon.png" style="width: 2.5rem;">
+                    <h2 style="color: #5B2333;">Add New Todo</h2>
+                </div>
+                <div>
+                    <img src="img/input_task.png" >
+                    <label for="task">Todo Task</label>
+                </div>
+                <input id="task" type="text" placeholder="Enter your task...">
+                <div>
+                    <img src="img/input_time.png">
+                    <label for="tune">Due Time</label>
+                </div>
+                <input id="time" type="time">
+                <div>
+                    <img src="img/input_desc.png">
+                    <label for="description">Description</label>
+                </div>
+                <textarea id="description" style="height: 5rem;" placeholder="Add description..."></textarea>
+                <button id="add" onclick="addTask()"><img src="img/add_icon.png" style="width: 2rem;"><p>Add Todo</p></button>
+            </div>
+        </section>
+
+        <section id="display_todo">
+            <div class="container">
+                <div id="head">
+                    <img src="img/icon.png" style="width: 2.5rem;">
+                    <h2 style="color: #5B2333;">Your Todos</h2>
+                    <span id="number_task">0 tasks</span>
+                </div>
+                <div id="task_list" style="color: #5B2333; margin-top: 1rem;">
+
+                </div>
+            </div>
+        </section>
+    </body>
+    
+    <script src="scripts.js"></script>
+</html>
